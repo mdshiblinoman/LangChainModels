@@ -13,7 +13,7 @@ documents = [
     "Paris is the capital of France"
 ]
 
-query = 'tell me about bumrah'
+query = 'tell me about Dhaka'
 
 doc_embeddings = embedding.embed_documents(documents)
 query_embedding = embedding.embed_query(query)
